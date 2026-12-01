@@ -1,19 +1,19 @@
 #!/usr/bin/env python3
 """Write the donut recipe entry to /output/entry.txt."""
 
-RECIPE = """Golden Milk Donuts (1 kg high-protein flour)
+RECIPE = """Brown Butter Donuts (1 kg high-protein flour)
 
-Dough: 1 kg high-protein flour, 14 g instant yeast, 120 g sugar, 4 eggs (200 g), 420 ml warm milk (38 C), 90 g butter, 12 g salt, 2 tsp vanilla.
+Dough: 1 kg high-protein flour, 14 g instant yeast, 120 g sugar, 4 eggs (200 g), 420 ml warm milk (38 C), 110 g butter, 12 g salt, 2 tsp vanilla.
 
-Mix flour, yeast and sugar. Add eggs, milk and vanilla, knead 12 min until smooth. Work in butter and salt, knead 5 min more until it passes the windowpane test.
+Mix flour, yeast, sugar. Add eggs, milk, vanilla; knead 12 min until smooth. Knead in butter, salt 5 min more until paper-thin when stretched.
 
-Proof 60 min covered in a warm spot until doubled. Divide into 24 balls of 65 g, roll smooth, flatten, poke a hole with a floured finger. Proof 35 min more until puffy.
+Cover, proof 60 min warm until doubled. Shape 28 balls of 67 g, flatten, poke a hole with a floured finger. Proof 35 min more until puffy.
 
-Fry at 170-175 C, 90 seconds a side, until deep gold. Drain on a wire rack, never paper towels.
+Fry 170-175 C, 90 seconds a side, until deep gold. Drain on a wire rack, not paper towels. Cool briefly before glazing, or it melts off.
 
-Glaze 1, brown butter: brown 60 g butter, whisk with 150 g icing sugar and 3 tbsp milk. Glaze 2, cocoa crunch: melt 150 g dark chocolate with 1 tbsp oil, dip, scatter crushed peanuts.
+Glaze 1, brown butter: brown 60 g butter, whisk in 150 g icing sugar, 3 tbsp milk. Glaze 2, cocoa crunch: melt 150 g dark chocolate, 1 tbsp oil; dip, scatter crushed peanuts.
 
-Tips: hold oil at 170-175 C; too cool soaks up grease, too hot browns raw middles. Fry three at a time. Eat the same day, or warm 10 seconds to bring back the soft crumb."""
+Tips: hold oil 170-175 C; cool oil soaks in grease, hot oil browns raw middles. Poke the risen dough: a slow-filling dent means it is ready. Eat same day; microwave 10 seconds next day to soften."""
 
 if __name__ == "__main__":
     import os
